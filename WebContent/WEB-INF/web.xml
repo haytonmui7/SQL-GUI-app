@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+
+    <display-name>Project 4 Web Application</display-name>
+
+    <!-- Authentication Servlet -->
+    <servlet>
+        <servlet-name>AuthenticationServlet</servlet-name>
+        <servlet-class>AuthenticationServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AuthenticationServlet</servlet-name>
+        <url-pattern>/AuthenticationServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- Root Servlet -->
+    <servlet>
+        <servlet-name>RootServlet</servlet-name>
+        <servlet-class>RootServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RootServlet</servlet-name>
+        <url-pattern>/RootServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- Client Servlet -->
+    <servlet>
+        <servlet-name>ClientServlet</servlet-name>
+        <servlet-class>ClientServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ClientServlet</servlet-name>
+        <url-pattern>/ClientServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- DataEntry Servlet -->
+    <servlet>
+        <servlet-name>DataEntryServlet</servlet-name>
+        <servlet-class>DataEntryServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DataEntryServlet</servlet-name>
+        <url-pattern>/DataEntryServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- Accountant Servlet -->
+    <servlet>
+        <servlet-name>AccountantServlet</servlet-name>
+        <servlet-class>AccountantServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AccountantServlet</servlet-name>
+        <url-pattern>/AccountantServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- Welcome File (optional) -->
+    <welcome-file-list>
+        <welcome-file>authentication.jsp</welcome-file>
+    </welcome-file-list>
+</web-app>
